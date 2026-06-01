@@ -1,0 +1,33 @@
+node_modules
+dist
+.next
+.env
+.env.local
+.DS_Store
+*.log
+tsconfig.tsbuildinfo
+
+# Generated assets — uploaded to Supabase Storage (site-assets bucket).
+# The build dir keeps local copies as dev artifacts; git ships URLs only.
+# See skill/references/asset-hosting.md.
+raw/
+public/frames/
+public/frames-source/
+public/section-*.jpg
+public/section-*.png
+public/section-*.webp
+public/service-*.jpg
+public/service-*.png
+public/service-*.webp
+public/scene-*.jpg
+public/scene-*.png
+public/rotate-*.mp4
+
+# Test artifacts
+tests/screenshots/
+test-results/
+playwright-report/
+
+# Editor
+.vscode
+.idea

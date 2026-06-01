@@ -1,0 +1,20 @@
+[
+  { "slot": "og-image", "keyword": "patagonia torres del paine mountains", "orientation": "landscape", "w": 1200, "h": 630 },
+  { "slot": "section-approach", "keyword": "mountain guide hiking patagonia trail", "orientation": "landscape", "w": 1400, "h": 1000 },
+  { "slot": "section-cta", "keyword": "patagonia glacier dramatic landscape dusk", "orientation": "landscape", "w": 1600, "h": 900 },
+
+  { "slot": "service-torres-del-paine-circuit", "keyword": "torres del paine granite towers trek", "orientation": "portrait", "w": 800, "h": 1000 },
+  { "slot": "service-dientes-de-navarino", "keyword": "rugged mountain ridge hiker", "orientation": "portrait", "w": 800, "h": 1000 },
+  { "slot": "service-patagonia-packraft", "keyword": "packraft glacial river patagonia", "orientation": "portrait", "w": 800, "h": 1000 },
+  { "slot": "service-ski-touring-andes", "keyword": "ski touring volcano andes chile", "orientation": "portrait", "w": 800, "h": 1000 },
+  { "slot": "service-cape-horn-sail", "keyword": "sailing yacht ocean expedition", "orientation": "portrait", "w": 800, "h": 1000 },
+  { "slot": "service-aysen-fjords", "keyword": "fjord glacier wilderness", "orientation": "portrait", "w": 800, "h": 1000 },
+
+  { "slot": "journal-reading-patagonia-weather", "keyword": "storm clouds patagonia mountains weather", "orientation": "landscape", "w": 900, "h": 600 },
+  { "slot": "journal-what-fits-in-a-55-litre-pack", "keyword": "hiking backpack gear", "orientation": "landscape", "w": 900, "h": 600 },
+  { "slot": "journal-the-case-for-going-slow", "keyword": "hiker resting alpine lake golden hour patagonia", "orientation": "landscape", "w": 900, "h": 600 },
+
+  { "slot": "gallery-1", "keyword": "guanaco patagonia grassland", "orientation": "landscape", "w": 800, "h": 600 },
+  { "slot": "gallery-2", "keyword": "tent camping night stars", "orientation": "landscape", "w": 800, "h": 600 },
+  { "slot": "gallery-3", "keyword": "grey glacier ice patagonia turquoise", "orientation": "landscape", "w": 800, "h": 600 }
+]
